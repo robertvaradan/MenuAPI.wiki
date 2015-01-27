@@ -2,7 +2,7 @@
 
 Welcome to the MenuAPI wiki! You can learn all about this resource and how to use it.
 
-Please note, these tutorials are for Developers. You can learn about installing Bukkit plugins <a href="">here</a>.
+Please note, these tutorials are for Bukkit API plugin developers. You can learn about installing Bukkit plugins <a href="">here</a>.
 
 # Contents
 
